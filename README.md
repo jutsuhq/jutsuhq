@@ -41,6 +41,11 @@ Jutsu Studio also installs with Homebrew: `brew install jutsuhq/tap/jutsu-studio
 <td><a href="https://github.com/jutsuhq/jutsu-studio-ios"><b>Jutsu for iPhone</b></a> <a href="https://github.com/jutsuhq/jutsu-studio-ios/stargazers"><img src="https://img.shields.io/github/stars/jutsuhq/jutsu-studio-ios?style=social" alt="Stars" align="absmiddle"></a><br>Open-source Higgsfield app for iPhone and iPad. Motion transfer, character swap, restyle and images on your own account, with the price before every take and no server in between. iOS 18 or later.</td>
 <td nowrap><a href="https://github.com/jutsuhq/jutsu-studio-ios#build-from-source">Build</a> · <a href="https://jutsustudio.com/ios/">Site</a></td>
 </tr>
+<tr>
+<td align="center" width="72"><img src="https://raw.githubusercontent.com/jutsuhq/scriptpath/main/docs/assets/icon.png" width="56" alt=""></td>
+<td><a href="https://github.com/jutsuhq/scriptpath"><b>Scriptpath</b></a> <a href="https://github.com/jutsuhq/scriptpath/stargazers"><img src="https://img.shields.io/github/stars/jutsuhq/scriptpath?style=social" alt="Stars" align="absmiddle"></a><br>Free voice teleprompter for iPhone. The script scrolls as you read aloud and waits when you go off-script, takes are 1080p or 4K with no watermark, and speech is recognized on the phone. iOS 26 or later.</td>
+<td nowrap><a href="https://apps.apple.com/app/id6847059951">App Store</a> · <a href="https://jutsustudio.com/scriptpath/">Site</a></td>
+</tr>
 </table>
 
 ### Windows and Linux
